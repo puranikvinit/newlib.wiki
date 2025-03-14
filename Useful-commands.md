@@ -5,7 +5,15 @@ spike pk -p -s a.out
 spike --isa=$MARCH riscv32-unknown-elf/bin/pk -p -s a.out
 ```
 
-When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest.
+<br>To change the compile options when compiling standalone `newlib`, use:
+
+```
+make CFLAGS="your flag options here" -j$(nproc)
+```
+
+You can change its optimization level. If you use `-Os` or `-Oz`, those will define the `__OPTIMIZE_SIZE__` macro.
+
+<br>When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest.
 
 Another useful option is `-Wa,-L` which passes `-L` to the assembler. This preserves [local symbols](https://sourceware.org/binutils/docs/as/Symbol-Names.html), such as local labels for assembly files. It looks like the RISC-V toolchain does it by default (but stock `gcc` on my system does not).
 
