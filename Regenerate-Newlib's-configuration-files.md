@@ -3,7 +3,7 @@ You need to regenerate Newlib's configuration files in order to test your change
 <br>Set initial variable and create directory:
 
 ```
-AUTO="$HOME"/auto
+AUTO="${HOME}"/auto
 mkdir -p "$AUTO"
 ```
 
