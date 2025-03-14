@@ -1,0 +1,12 @@
+Running 64- and 32-bit RISC-V binaries, respectively:
+
+```
+spike pk -p -s a.out
+spike --isa=$MARCH riscv32-unknown-elf/bin/pk -p -s a.out
+```
+
+When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest.
+
+Another useful option is `-Wa,-L` which passes `-L` to the assembler. This preserves [local symbols](https://sourceware.org/binutils/docs/as/Symbol-Names.html), such as local labels for assembly files. It looks like the RISC-V toolchain does it by default (but stock `gcc` on my system does not).
+
+You can use either `objdump` or `gdb` to disassemble binaries. The `--disassembler-color=on` option is very useful (I recommend creating an alias with `alias` because typing it out is very tedious). Disassemble a single function with `--disassemble=<name>`. `-S` displays source code intermixed with disassembly (remember to add debugging), and `-l` adds the source file name and line number. Keep in mind that debugging with a high level of optimization (e.g., `-O3`) will mess with debugging info and potentially give you misleading results (e.g., you're not really at this specific line of source code).
