@@ -2,4 +2,4 @@
 
 [[Regenerating Newlib's configuration files|Regenerate-Newlib's-configuration-files]]
 
-Useful commmands
+[[Useful commmands|Useful-commands]]
