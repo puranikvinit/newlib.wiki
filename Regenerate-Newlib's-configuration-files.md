@@ -35,4 +35,4 @@ make -j$(nproc)
 make install
 ```
 
-<br>Now to regenerate Newlib's configuration files, change to the top-level `newlib` directory (so in the toolchain example, `$RISCV/newlib-cygwin/newlib`) and run `PATH="$AUTO"/bin:$PATH autoreconf`. The [Newlib FAQ](https://sourceware.org/newlib/faq.html#q8) mentions not submitting generated files, so if you do commit them, do so in a separate commit in your patch series so it can be discarded.
+<br>Now to regenerate Newlib's configuration files, change to the top-level `newlib` directory (so in the toolchain example, `$RISCV/newlib-cygwin/newlib`) and run `PATH="${AUTO}/bin:$PATH" autoreconf`. The [Newlib FAQ](https://sourceware.org/newlib/faq.html#q8) mentions not submitting generated files, so if you do commit them, do so in a separate commit in your patch series so it can be discarded.
