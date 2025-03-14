@@ -1,4 +1,4 @@
-Building the toolchain
+[[Building the toolchain|Building-the-toolchain]]
 
 Regenerating build files
 
