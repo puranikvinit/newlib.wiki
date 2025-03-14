@@ -8,10 +8,10 @@ spike --isa=$MARCH riscv32-unknown-elf/bin/pk -p -s a.out
 <br>To change the compile options when compiling standalone `newlib`, use:
 
 ```
-make CFLAGS="your flag options here" -j$(nproc)
+make CFLAGS="your options here" -j$(nproc)
 ```
 
-You can change its optimization level. If you use `-Os` or `-Oz`, those will define the `__OPTIMIZE_SIZE__` macro.
+You can change its optimization level. If you use `-Os` or `-Oz`, either will define the `__OPTIMIZE_SIZE__` macro.
 
 <br>When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest.
 
