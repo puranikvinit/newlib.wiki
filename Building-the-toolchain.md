@@ -61,8 +61,8 @@ mkdir build
 cd build
 export CC="${RISCV}/bin/riscv32-unknown-elf-gcc"
 export LD="${RISCV}/bin/riscv32-unknown-elf-ld"
-export CFLAGS_FOR_TARGET="-march=$MARCH -mabi=$MABI -O3"
-export LDFLAGS_FOR_TARGET="$CFLAGS_FOR_TARGET"
+export CFLAGS="-march=$MARCH -mabi=$MABI -g -O2"
+export LDFLAGS="$CFLAGS"
 ../configure --host=riscv32-unknown-elf
 make -j$(nproc)
 ```
