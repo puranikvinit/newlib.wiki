@@ -1,0 +1,8 @@
+* [ar](https://man7.org/linux/man-pages/man1/ar.1.html)
+* [as](https://man7.org/linux/man-pages/man1/as.1.html)
+* [cpp](https://www.man7.org/linux/man-pages/man1/cpp.1.html)
+* [gcc](https://man7.org/linux/man-pages/man1/gcc.1.html)
+* [gdb](https://man7.org/linux/man-pages/man1/gdb.1.html)
+* [ld](https://man7.org/linux/man-pages/man1/ld.1.html)
+* [objdump](https://man7.org/linux/man-pages/man1/objdump.1.html)
+* [readelf](https://man7.org/linux/man-pages/man1/readelf.1.html)
