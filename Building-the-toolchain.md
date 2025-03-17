@@ -60,9 +60,7 @@ cd newlib-cygwin/newlib
 mkdir build
 cd build
 export CC="${RISCV}/bin/riscv32-unknown-elf-gcc"
-export LD="${RISCV}/bin/riscv32-unknown-elf-ld"
 export CFLAGS="-march=$MARCH -mabi=$MABI -g -O2"
-export LDFLAGS="$CFLAGS"
 ../configure --host=riscv32-unknown-elf
 make -j$(nproc)
 ```
