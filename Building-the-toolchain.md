@@ -46,7 +46,7 @@ PATH="${RISCV}/bin:$PATH" ../configure --prefix="$RISCV" --host=riscv64-unknown-
 PATH="${RISCV}/bin:$PATH" make -j$(nproc)
 make install
 rm -rf *
-PATH="${RISCV}/bin:$PATH" ../configure --prefix="$RISCV" --host=riscv32-unknown-elf --with-arch="$MARCH" --with-abi="$MABI"
+PATH="${RISCV}/bin:$PATH" ../configure --prefix="$RISCV" --host=riscv32-unknown-elf --with-arch=$MARCH --with-abi=$MABI
 PATH="${RISCV}/bin:$PATH" make -j$(nproc)
 make install
 ```
