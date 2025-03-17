@@ -3,3 +3,5 @@
 [[Regenerating Newlib's configuration files|Regenerate-Newlib's-configuration-files]]
 
 [[Useful commmands|Useful-commands]]
+
+[[Useful man pages|Useful-man-pages]]
