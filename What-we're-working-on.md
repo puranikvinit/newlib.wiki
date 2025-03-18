@@ -2,7 +2,7 @@
 * `stpcpy()`
 * `strcpy()`
 * `strlen()`
-* Branch: `stropt_v4`
+* Branches: `stropt_v4`, `stropt_v5`
 
 <br>
 
