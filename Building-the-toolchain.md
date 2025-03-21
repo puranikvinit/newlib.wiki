@@ -12,9 +12,10 @@ mkdir -p "$RISCV"
 cd "$RISCV"
 git clone https://github.com/riscv-collab/riscv-gnu-toolchain
 cd riscv-gnu-toolchain
+sed -Ei '/llvm/,/branch/s/(branch\s*=).*/\1 main/' .gitmodules
 mkdir build
 cd build
-../configure --prefix="$RISCV" --with-arch=$MARCH --with-abi=$MABI
+../configure --prefix="$RISCV" --with-arch=$MARCH --with-abi=$MABI --enable-llvm
 make -j$(nproc)
 rm -rf *
 ../configure --prefix="$RISCV"
