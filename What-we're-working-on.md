@@ -2,6 +2,7 @@
 * `stpcpy()`
 * `strcpy()`
 * `strlen()`
+* `memset()`
 * Branches: `stropt_v4`, `stropt_v5`
 
 <br>
