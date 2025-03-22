@@ -13,7 +13,6 @@ cd "$RISCV"
 git clone https://github.com/riscv-collab/riscv-gnu-toolchain
 cd riscv-gnu-toolchain
 git submodule set-branch -b main llvm
-git submodule sync
 git submodule update --init --remote llvm
 mkdir build
 cd build
