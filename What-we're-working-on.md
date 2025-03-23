@@ -26,7 +26,7 @@
 
 **Done/In progress:**
 * `memcpy()` done by Mahmoud
-* `strcmp()` done by Vinit
+* `strcmp()` done/worked on by Vinit
 * `stpcpy()`, `strcpy`, `strlen()` done by Eric
 * `memmove()` done by Marlene
 * `memset()` worked on by Eric
