@@ -11,7 +11,7 @@ spike --isa=$MARCH riscv32-unknown-elf/bin/pk -p -s a.out
 make CFLAGS="your options here" -j$(nproc)
 ```
 
-You can change its optimization level. If you use `-Os` or `-Oz`, either will define the `__OPTIMIZE_SIZE__` macro.
+You can change its optimization level. If you use `-Os` or `-Oz`, either will define the `__OPTIMIZE_SIZE__` macro. Use `CCASFLAGS` to change options for the assembler.
 
 <br>When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest. Use `-fno-builtin` to prevent the compiler from replacing various library function calls with special versions.
 
