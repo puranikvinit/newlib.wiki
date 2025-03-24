@@ -1,7 +1,7 @@
 ### Eric
-* `stpcpy()`
-* `strcpy()`
-* `strlen()`
+* ~~`stpcpy()`~~
+* ~~`strcpy()`~~
+* ~~`strlen()`~~
 * `memset()`
 * Branches: `stropt_v4`, `stropt_v5`
 
