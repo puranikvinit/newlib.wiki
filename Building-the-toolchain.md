@@ -2,7 +2,8 @@ Set initial variables and create the toolchain's directory:
 
 ```
 RISCV="${HOME}/riscv"
-MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zicond_zicsr_zifencei
+MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zcd_zcf_zicond_zicsr_zifencei
+#MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zcd_zcf_zclsd_zicond_zicsr_zifencei
 MABI=ilp32
 mkdir -p "$RISCV"
 ```
@@ -62,7 +63,7 @@ cd newlib-cygwin/newlib
 mkdir build
 cd build
 export CC="${RISCV}/bin/riscv32-unknown-elf-gcc"
-export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3"
+export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3 -Werror=implicit-function-declaration"
 ../configure --host=riscv32-unknown-elf
 make -j$(nproc)
 ```
