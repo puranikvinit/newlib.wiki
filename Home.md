@@ -8,4 +8,6 @@
 
 [[RISC-V links|RISC‐V-links]]
 
+[[Useful resources for benchmarking|Useful-resources-for-benchmarking]]
+
 [[What we're working on|What-we're-working-on]]
