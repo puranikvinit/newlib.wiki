@@ -2,7 +2,7 @@ Set initial variables and create the toolchain's directory:
 
 ```
 RISCV="${HOME}/riscv"
-MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zicond_zicsr_zifencei_zilsd
+MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zicond_zicsr_zifencei
 #MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zclsd_zicond_zicsr_zifencei_zilsd
 MABI=ilp32
 mkdir -p "$RISCV"
