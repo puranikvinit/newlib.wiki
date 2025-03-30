@@ -19,6 +19,8 @@
 
 ### Vinit
 * `strcmp()`
+* `setjmp()`
+* Branches: `strcmp-opt`, `setjmp-opt`
 
 <br>
 
@@ -31,7 +33,7 @@
 
 **In progress:**
 * `memset()` worked on by Eric
-* `strcmp()` worked on by Vinit
+* `strcmp()`, `setjmp()` worked on by Vinit
 
 **To do:**
 * `memclr()` doesn't exist at all yet, probably similiar to `memset()`
