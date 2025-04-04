@@ -1,6 +1,6 @@
 Set initial variables and create the toolchain's directory:
 
-```
+```bash
 RISCV="${HOME}/riscv"
 MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zicntr_zicond_zicsr_zifencei
 #MARCH=rv32ic_zba_zbb_zbc_zbkb_zbs_zca_zcb_zclsd_zicntr_zicond_zicsr_zifencei_zilsd
@@ -9,7 +9,7 @@ mkdir -p "$RISCV"
 ```
 <br>Build `riscv-gnu-toolchain`:
 
-```
+```bash
 cd "$RISCV"
 git clone https://github.com/riscv-collab/riscv-gnu-toolchain
 cd riscv-gnu-toolchain
@@ -26,7 +26,7 @@ make -j$(nproc)
 
 <br>Build `spike`:
 
-```
+```bash
 cd "$RISCV"
 git clone https://github.com/riscv-software-src/riscv-isa-sim.git
 cd riscv-isa-sim
@@ -39,7 +39,7 @@ make install
 
 <br>For building `pk`, because the path to the toolchain's binaries aren't in my `$PATH` variable, I have to prefix some of the build commands with `PATH="${RISCV}/bin:$PATH"`:
 
-```
+```bash
 cd "$RISCV"
 git clone https://github.com/riscv-software-src/riscv-pk.git
 cd riscv-pk
@@ -56,7 +56,7 @@ make install
 
 <br>Build standalone `newlib`:
 
-```
+```bash
 cd "$RISCV"
 git clone https://sourceware.org/git/newlib-cygwin.git
 cd newlib-cygwin/newlib
