@@ -2,14 +2,14 @@ You need to regenerate Newlib's configuration files in order to test your change
 
 <br>Set initial variable and create directory:
 
-```
+```bash
 AUTO="${HOME}/auto"
 mkdir -p "$AUTO"
 ```
 
 <br>Build `autoconf`:
 
-```
+```bash
 cd "$AUTO"
 wget https://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.gz
 tar xf autoconf-2.69.tar.gz
@@ -23,7 +23,7 @@ make install
 
 <br>Build `automake`:
 
-```
+```bash
 cd "$AUTO"
 wget https://ftp.gnu.org/gnu/automake/automake-1.15.1.tar.gz
 tar xf automake-1.15.1.tar.gz
