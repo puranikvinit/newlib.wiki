@@ -1,13 +1,14 @@
 Running 64- and 32-bit RISC-V binaries, respectively:
 
-```
+```bash
+# Use rv64gc_* for 64-bit ISA
 spike pk -p -s a.out
 spike --isa=$MARCH riscv32-unknown-elf/bin/pk -p -s a.out
 ```
 
 <br>To change the compile options when compiling standalone `newlib`, use:
 
-```
+```bash
 make CFLAGS="your options here" -j$(nproc)
 ```
 
