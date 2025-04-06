@@ -14,7 +14,7 @@ make CFLAGS="your options here" -j$(nproc)
 
 You can change its optimization level. If you use `-Os` or `-Oz`, either will define the `__OPTIMIZE_SIZE__` macro. Use `CCASFLAGS` to change options for the assembler.
 
-<br>When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest. Use `-fno-builtin` to prevent the compiler from replacing various library function calls with special versions.
+<br>When compiling binaries, you can use the `-g` flag, which adds debugging info to the binary. It doesn't interfere with optimizations. There are multiple levels of debugging. `-g3` and `-ggdb3` are the highest. Use `-fno-builtin` to prevent the compiler from replacing various library function calls with special versions. The `-frecord-gcc-switches` option saves the command line that was invoked to compile a C file into an ELF section named `.GCC.command.line`. You can dump its contents with `readelf -p .GCC.command.line [filename]`.
 
 Another useful option is `-Wa,-L` which passes `-L` to the assembler. This preserves [local symbols](https://sourceware.org/binutils/docs/as/Symbol-Names.html), such as local labels for assembly files. It looks like the RISC-V toolchain does it by default (but stock `gcc` on my system does not). Be aware that if you're linking, the linker may remove them. I don't know how to unset the `-X` option passed to the linker (it's included by default).
 
