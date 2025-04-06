@@ -63,7 +63,17 @@ cd newlib-cygwin/newlib
 mkdir build
 cd build
 export CC="${RISCV}/bin/riscv32-unknown-elf-gcc"
-export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3 -Werror=implicit-function-declaration"
+export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3 -Werror=implicit-function-declaration -frecord-gcc-switches"
 ../configure --host=riscv32-unknown-elf
 make -j$(nproc)
+```
+
+<br>64-bit `newlib` notes:
+
+```bash
+MARCH=rv64idc_zba_zbb_zbc_zbkb_zbs_zca_zcb_zicntr_zicond_zicsr_zifencei
+MABI=lp64d
+export CC="${RISCV}/bin/riscv64-unknown-elf-gcc"
+export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3 -Werror=implicit-function-declaration -frecord-gcc-switches"
+../configure --host=riscv64-unknown-elf
 ```
