@@ -26,13 +26,12 @@
 <br>
 
 ### Code size optimizations status
-Branch: `size-opt`
 
-**Done**
+**In Upstream**
 * `memcpy()` done by Mahmoud
 * `memset()` done by Eric, Marlene
 * `memmove()` done by Marlene
-* `stpcpy()`, `strcpy`, `strlen()` done by Eric (already upstreamed)
+* `stpcpy()`, `strcpy`, `strlen()` done by Eric
 
 **In progress:**
 * `strcmp()`, `setjmp()` worked on by Vinit
