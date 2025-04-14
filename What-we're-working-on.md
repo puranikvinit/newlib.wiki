@@ -3,7 +3,7 @@
 * ~~`strcpy()`~~
 * ~~`strlen()`~~
 * `memset()`
-* Branches: `stropt_v4`, `stropt_v5`
+* Branches: `memset`, `stropt_v4`, and `stropt_v5`
 
 <br>
 
