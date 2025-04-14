@@ -4,5 +4,6 @@
 * [gcc](https://man7.org/linux/man-pages/man1/gcc.1.html)
 * [gdb](https://man7.org/linux/man-pages/man1/gdb.1.html)
 * [ld](https://man7.org/linux/man-pages/man1/ld.1.html)
+* [nm](https://www.man7.org/linux/man-pages/man1/nm.1.html)
 * [objdump](https://man7.org/linux/man-pages/man1/objdump.1.html)
 * [readelf](https://man7.org/linux/man-pages/man1/readelf.1.html)
