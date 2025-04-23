@@ -2,7 +2,9 @@
 * ~~`stpcpy()`~~
 * ~~`strcpy()`~~
 * ~~`strlen()`~~
-* `memset()`
+* ~~`memset()`~~
+* `memchr()`
+* `memrchr()`
 * Branches: `memset`, `stropt_v4`, and `stropt_v5`
 
 <br>
@@ -34,8 +36,8 @@
 * `stpcpy()`, `strcpy`, `strlen()` done by Eric
 
 **In progress:**
+* `memchr()`/`memrchr()` worked on by Eric
 * `strcmp()`, `setjmp()` worked on by Vinit
 
 **To do:**
-* `memchr()`, `memrchr()`
 * `memclr()` doesn't exist at all yet, probably similiar to `memset()`
