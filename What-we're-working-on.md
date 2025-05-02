@@ -5,7 +5,7 @@
 * ~~`memset()`~~
 * `memchr()`
 * `memrchr()`
-* Branches: `memset`, `stropt_v4`, and `stropt_v5`
+* Branches: `memchr`, `memset`, `stropt_v4`, and `stropt_v5`
 
 <br>
 
