@@ -16,7 +16,7 @@
 
 ### Marlene
 * `memmove()`
-* Branch: `memmove_opt_v1`
+* Branch: `memmove_opt_v1`, `memmove_speed_opt`
 
 <br>
 
@@ -29,15 +29,15 @@
 
 ### Code size optimizations status
 
-**In Upstream**
+**In Upstream:**
 * `memcpy()` done by Mahmoud
 * `memset()` done by Eric, Marlene
 * `memmove()` done by Marlene
 * `stpcpy()`, `strcpy`, `strlen()` done by Eric
 
-**In progress:**
+**In Progress:**
 * `memchr()`/`memrchr()` worked on by Eric
 * `strcmp()`, `setjmp()` worked on by Vinit
 
-**To do:**
+**To Do:**
 * `memclr()` doesn't exist at all yet, probably similiar to `memset()`
