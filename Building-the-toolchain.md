@@ -77,3 +77,20 @@ export CC="${RISCV}/bin/riscv64-unknown-elf-gcc"
 export CFLAGS="-march=$MARCH -mabi=$MABI -g -O3 -Werror=implicit-function-declaration -frecord-gcc-switches"
 ../configure --host=riscv64-unknown-elf
 ```
+
+<br>Notes about manually building a cross compiler:
+
+```bash
+# Linux kernel system headers
+make headers_install ARCH=riscv INSTALL_HDR_PATH=$HOME/riscv/cc
+
+# binutils
+../configure --prefix=$HOME/riscv/cc --target=riscv32-unknown-elf
+
+# glibc
+../configure --prefix=$HOME/riscv/cc --with-headers=$HOME/riscv/cc/include --target=riscv32-unknown-elf
+../configure --prefix=$HOME/riscv/cc --with-headers=$HOME/riscv/cc/include CC="gcc -m32" CXX="g++ -m32" --target=riscv32-unknown-elf
+
+# gcc
+../configure --prefix=$HOME/riscv/cc --target=riscv32-unknown-elf --with-sysroot=$HOME/riscv/cc --with-native-system-header-dir=/include --enable-languages=c --disable-bootstrap
+```
