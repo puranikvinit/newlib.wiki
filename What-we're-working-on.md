@@ -36,7 +36,6 @@
 * `memchr()`, `memrchr()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
 
 **In Progress:**
-* `memchr()`/`memrchr()` worked on by Eric
 * `strcmp()`, `setjmp()` worked on by Vinit
 
 **To Do:**
