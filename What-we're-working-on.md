@@ -35,9 +35,13 @@
 * `memmove()` done by Marlene
 * `memchr()`, `memrchr()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
 
+<br>
+
 **In Progress:**
 * `strcmp()`, `setjmp()` worked on by Vinit
 * `memset()` (speed), waiting for maintainer review, worked on by Eric
+
+<br>
 
 **To Do:**
 * `memclr()` doesn't exist at all yet, probably similiar to `memset()`
