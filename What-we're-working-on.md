@@ -27,7 +27,7 @@
 
 <br>
 
-### Code size optimizations status
+### Code size and speed optimizations status
 
 **In Upstream:**
 * `memcpy()` done by Mahmoud
