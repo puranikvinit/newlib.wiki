@@ -37,6 +37,7 @@
 
 **In Progress:**
 * `strcmp()`, `setjmp()` worked on by Vinit
+* `memset()` (speed), waiting for maintainer review, worked on by Eric
 
 **To Do:**
 * `memclr()` doesn't exist at all yet, probably similiar to `memset()`
