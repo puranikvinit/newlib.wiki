@@ -3,8 +3,8 @@
 * ~~`strcpy()`~~
 * ~~`strlen()`~~
 * ~~`memset()`~~
-* `memchr()`
-* `memrchr()`
+* ~~`memchr()`~~
+* ~~`memrchr()`~~
 * Branches: `memchr`, `memset`, `stropt_v4`, and `stropt_v5`
 
 <br>
@@ -33,7 +33,7 @@
 * `memcpy()` done by Mahmoud
 * `memset()` done by Eric, Marlene
 * `memmove()` done by Marlene
-* `stpcpy()`, `strcpy`, `strlen()` done by Eric
+* `memchr()`, `memrchr()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
 
 **In Progress:**
 * `memchr()`/`memrchr()` worked on by Eric
