@@ -39,7 +39,7 @@
 
 **In Progress:**
 * `strcmp()`, `setjmp()` worked on by Vinit
-* `memset()` (speed), waiting for maintainer review, worked on by Eric
+* `memset()` (speed), maintainer reviewed and approved, now waiting to be upstreamed, worked on by Eric
 
 <br>
 
