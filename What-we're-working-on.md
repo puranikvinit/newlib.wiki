@@ -32,6 +32,7 @@
 **In Upstream:**
 * `memcpy()` done by Mahmoud
 * `memset()` (size) done by Eric, Marlene
+* `memset()` (speed) done by Eric
 * `memmove()` done by Marlene
 * `memchr()`, `memrchr()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
 
@@ -39,7 +40,6 @@
 
 **In Progress:**
 * `strcmp()`, `setjmp()` worked on by Vinit
-* `memset()` (speed), maintainer reviewed and approved, now waiting to be upstreamed, worked on by Eric
 
 <br>
 
