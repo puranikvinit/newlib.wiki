@@ -33,7 +33,7 @@
 * `memcpy()` done by Mahmoud
 * `memset()` (size) done by Eric, Marlene
 * `memmove()` done by Marlene
-* `memchr()`, `memrchr()`, `memset()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
+* `memchr()`, `memrchr()`, `memset()`, `stpcpy()`, `strcpy()`, and `strlen()` done by Eric
 
 <br>
 
