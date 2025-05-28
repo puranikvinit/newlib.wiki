@@ -32,9 +32,8 @@
 **In Upstream:**
 * `memcpy()` done by Mahmoud
 * `memset()` (size) done by Eric, Marlene
-* `memset()` (speed) done by Eric
 * `memmove()` done by Marlene
-* `memchr()`, `memrchr()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
+* `memchr()`, `memrchr()`, `memset()`, `stpcpy()`, `strcpy`, and `strlen()` done by Eric
 
 <br>
 
